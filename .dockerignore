@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+.git/
+.venv/
+venv/
+env/
+*.log
+train_trl.ipynb
+validate_submission.sh

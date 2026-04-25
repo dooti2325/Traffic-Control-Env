@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "indian-traffic-signal-openenv"
+version = "1.0.0"
+description = "Indian Traffic Signal OpenEnv — seedable RL environment for mixed-traffic signal control"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "pydantic",
+    "uvicorn",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pyyaml",
+]
+
+[tool.setuptools]
+include-package-data = true
