@@ -1,3 +1,17 @@
+---
+title: Traffic Control Env
+emoji: 🚦
+colorFrom: green
+colorTo: blue
+sdk: docker
+app_port: 7860
+tags:
+  - openenv
+  - reinforcement-learning
+  - traffic-control
+  - fastapi
+---
+
 # Indian Traffic Signal OpenEnv
 
 A deterministic, seedable RL environment for Indian urban traffic signal control. The simulator models mixed traffic, pedestrian pressure, rain, emergency vehicles, unsafe switching, and hidden driver behavior.
